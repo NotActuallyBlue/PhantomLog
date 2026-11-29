@@ -16,7 +16,7 @@ Log your engine and transmission, watch live gauges on your phone, look through 
 * **Health check after every pull.** Tap a log and each pull is told plainly: timing pulled (which cylinder, at what rpm), boost against its target, fuel pressure, lambda against target, intake air and wheelspin, each green, yellow or red. It says what the log shows, not whether your tune is safe: that's your tuner's call. **Send to my tuner** shares the log with the check as text.
 * **Your logs at a glance.** Every log shows its pulls, peak boost, 0–60 and anything the check found ("Knock cyl 2", "Clean"), with filters for logs with pulls and flagged logs. The home screen shows your latest pulls.
 * **Log viewer.** Charts, split view, scatter, heatmap and a road dyno, right on the phone, in metric or imperial.
-* **Analyze.** Every full-throttle pull side by side: peak power, torque and boost (averaged, so one spike doesn't set the number), the worst knock and its cylinder, lambda against target, fuel pressure against setpoint, the pressure ratio (how hard the turbo works) and how far the intake air rose above the outside air, and 0–60, 40–80 and 60–100 mph times. Gear changes inside a pull are left out of timing, lambda and fuel pressure, so a shift doesn't look like knock or a lean mixture. The strongest pull is starred. Share it as a picture or copy it as text.
+* **Analyze.** Every full-throttle pull side by side: peak ECU power and torque (the ECU's own figures; the Dyno view estimates wheel power) and boost (averaged, so one spike doesn't set the number), the worst knock and its cylinder, lambda against target, fuel pressure against setpoint, the pressure ratio (how hard the turbo works) and how far the intake air rose above the outside air, and 0–60, 40–80 and 60–100 mph times (from the rear wheels when they're logged, so front wheelspin can't start the clock early). Gear changes inside a pull are left out of timing, lambda and fuel pressure, so a shift doesn't look like knock or a lean mixture. The strongest pull is starred. Share it as a picture or copy it as text.
 * **Compare.** Lay a second log over the first, lined up at the strongest pull of each, to see what a change did.
 * **Notes.** Add a note to any log (fuel, parts, weather) so you know what changed between two logs.
 * **Your files, your way.** Logs are CSV files in the same layout as Simos.app logs, so the tools you already use open them. Share them straight from the app, or open logs from Simos.app, Simos Tools or your PC with **Open file**.
@@ -37,7 +37,7 @@ PhantomLOG **only reads**: it never flashes or tunes your car. For flashing and 
 
 ## Install
 
-1. On your phone, open the [latest release](../../releases/latest) and download **PhantomLog-1.1.0.apk**.
+1. On your phone, open the [latest release](../../releases/latest) and download **PhantomLog-1.1.1.apk**.
 2. Open the file. Android asks to allow installs from this source the first time: allow it, then tap **Install**.
 3. Open PhantomLOG and allow **Nearby devices** (Bluetooth) when asked.
 
