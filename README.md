@@ -28,6 +28,10 @@ PhantomLOG **only reads**: it never flashes or tunes your car. For flashing and 
 <p align="center"><img src="img/home.png" width="240" alt="Home screen"> <img src="img/gauges.png" width="240" alt="Live gauges"> <img src="img/pull_check.png" width="240" alt="Health check after a pull"></p>
 <p align="center"><img src="img/gauges_landscape.png" width="600" alt="Gauges with the phone sideways"></p>
 
+PhantomLOG also sets up the **PhantomDASH**, the in-car dash that shows the same live data on the windshield:
+
+<p align="center"><img src="img/in_car_live.jpg" width="600" alt="PhantomDASH on a windshield mount in a Golf GTI at dusk, six live gauges"></p>
+
 ## What you need
 
 * An **Android phone**, Android 8 or newer, 64-bit (almost every phone from the last several years). The PhantomDASH page needs Android 10 or newer.
