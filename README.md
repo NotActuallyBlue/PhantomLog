@@ -5,6 +5,8 @@
 **The free Android app for your PhantomCAN.** Log your car, watch live gauges, and find out what happened on that last pull, no laptop
 needed. It also sets up your PhantomDASH. Tuned or stock, it works the same. Made by Ghostwerks.
 
+*Why does this exist? [Here's the story](https://github.com/NotActuallyBlue/PhantomCAN#why-i-built-this).*
+
 [Download](../../releases/latest) · [What it does](#what-it-does) · [What you need](#what-you-need) · [Install](#install) · [First log](#your-first-log) · [Good to know](#good-to-know) · [Credits and licenses](#credits-and-licenses)
 
 ## What it does
