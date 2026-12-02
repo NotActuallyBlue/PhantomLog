@@ -13,8 +13,8 @@ needed. It also sets up your PhantomDASH. Tuned or stock, it works the same. Mad
 
 * **Logging.** Records the engine (ECU) and the transmission (TCU) together into one file, with **mode 22** (any car, stock or tuned) or **HSL** (faster; needs a tune with the HSL patch). The app reads the ECU and gearbox codes (tuned ECUs included) and picks the matching list for your car: HSL when your software has one, otherwise mode 22. If the car turns HSL down, the app switches to mode 22 by itself.
 * **Up to 25 rows a second.** Engine and transmission are read side by side, so a slow gearbox does not hold the engine back.
-* **Live gauges.** Big, readable gauges with peaks and warning ranges, for when you don't have a PhantomDASH. Your first two gauges sit in one big card with a shift-light bar (or choose an even grid). Choose 4, 6 or 8 and what each one shows; the app keeps them for your car. A banner names any value that goes past its red limit. Turn the phone sideways for a phone-mount layout with three big numbers. Pick your turbo (IS20 or IS38, or automatic) when you change what to log.
-* **Health check after every pull.** Tap a log and each pull is told plainly: timing pulled (which cylinder, at what rpm), boost against its target, fuel pressure, lambda against target, intake air and wheelspin, each green, yellow or red. It says what the log shows, not whether your tune is safe: that's your tuner's call. **Send to my tuner** shares the log with the check as text.
+* **Live gauges.** Big, readable gauges with peaks and warning ranges, for when you don't have a PhantomDASH. Your first two gauges sit in one big card with a shift-light bar (or choose an even grid). Choose 4, 6 or 8 and what each one shows; the app keeps them for your car. A banner names any value that goes past its red limit, and you can set your own yellow and red limits for any gauge. Turn the phone sideways for a phone-mount layout with three big numbers. Pick your turbo (IS20 or IS38, or automatic) when you change what to log.
+* **Health check after every pull.** Tap a log and each pull is told plainly: timing pulled (which cylinder, at what rpm), boost against its target, fuel pressure, lambda against target, intake air and wheelspin, each green, yellow or red. It says what the log shows, not whether your tune is safe: that's your tuner's call. **Share** sends the log with the check as text.
 * **Your logs at a glance.** Every log shows its pulls, peak boost, 0–60 and anything the check found ("Knock cyl 2", "Clean"), with filters for logs with pulls and flagged logs. The home screen shows your latest pulls.
 * **Log viewer.** Charts, split view, scatter, heatmap and a road dyno, right on the phone, in metric or imperial.
 * **Analyze.** Every full-throttle pull side by side: ECU power and torque, boost, the worst knock and which cylinder, lambda and fuel
@@ -25,7 +25,7 @@ needed. It also sets up your PhantomDASH. Tuned or stock, it works the same. Mad
 * **Notes.** Add a note to any log (fuel, parts, weather) so you know what changed between two logs.
 * **Your files, your way.** Logs are CSV files in the same layout as Simos.app logs, so the tools you already use open them. Share them straight from the app, or open logs from Simos.app, Simos Tools or your PC with **Open file**.
 * **Remembers your setup.** The app reconnects to your dongle and picks the lists and gauges you chose for your car the last time.
-* **PhantomDASH settings.** Opens the dash's own settings page inside the app and joins the dash's Wi-Fi by itself (scan the dash's code once).
+* **PhantomDASH settings.** Opens the dash's own settings page inside the app and joins the dash's Wi-Fi for you (scan the dash's code once). Already on the dash's Wi-Fi? The app uses that.
 
 PhantomLOG **only reads**: it never flashes or tunes your car. For flashing and tuning, use Simos.app with your PhantomCAN.
 
@@ -45,7 +45,7 @@ PhantomLOG also sets up the **PhantomDASH**, the in-car dash that shows the same
 
 ## Install
 
-1. On your phone, open the [latest release](../../releases/latest) and download **PhantomLog-1.1.1.apk**.
+1. On your phone, open the [latest release](../../releases/latest) and download **PhantomLog-1.1.2.apk**.
 2. Open the file. Android asks to allow installs from this source the first time: allow it, then tap **Install**.
 3. Open PhantomLOG and allow **Nearby devices** (Bluetooth) when asked.
 
