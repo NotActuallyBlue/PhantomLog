@@ -16,7 +16,7 @@ needed. It also sets up your PhantomDASH. Tuned or stock, it works the same. Mad
 * **Live gauges.** Big, readable gauges with peaks and warning ranges, for when you don't have a PhantomDASH. Your first two gauges sit in one big card with a shift-light bar (or choose an even grid). Choose 4, 6 or 8 and what each one shows; the app keeps them for your car. A banner names any value that goes past its red limit, and you can set your own yellow and red limits for any gauge. Turn the phone sideways for a phone-mount layout with three big numbers. Pick your turbo (IS20 or IS38, or automatic) when you change what to log.
 * **Health check after every pull.** Tap a log and each pull is told plainly: timing pulled (which cylinder, at what rpm), boost against its target, fuel pressure, lambda against target, intake air and wheelspin, each green, yellow or red. It says what the log shows, not whether your tune is safe: that's your tuner's call. **Share** sends the log with the check as text.
 * **Your logs at a glance.** Every log shows its pulls, peak boost, 0–60 and anything the check found ("Knock cyl 2", "Clean"), with filters for logs with pulls and flagged logs. The home screen shows your latest pulls.
-* **Log viewer.** Charts, split view, scatter, heatmap and a road dyno, right on the phone, in metric or imperial. The dyno works out your power at the wheels from a full-throttle pull and shows the ECU's own figure beside it.
+* **Log viewer.** Charts, split view, scatter, heatmap and a road dyno, right on the phone, in metric or imperial. The dyno works out your power and torque at the wheels from a full-throttle pull, with estimates of what a Mustang dyno and a Dynojet would show.
 * **Analyze.** Every full-throttle pull side by side: ECU power and torque, boost, the worst knock and which cylinder, lambda and fuel
   pressure against target, how hard the turbo worked, how hot the intake air got, and your 0–60, 40–80 and 60–100 mph times. Shifts
   are left out, so a gear change doesn't look like knock, and the times come from the rear wheels when they're logged, so wheelspin
@@ -45,7 +45,7 @@ PhantomLOG also sets up the **PhantomDASH**, the in-car dash that shows the same
 
 ## Install
 
-1. On your phone, open the [latest release](../../releases/latest) and download **PhantomLog-1.1.3.apk**.
+1. On your phone, open the [latest release](../../releases/latest) and download **PhantomLog-1.1.4.apk**.
 2. Open the file. Android asks to allow installs from this source the first time: allow it, then tap **Install**.
 3. Open PhantomLOG and allow **Nearby devices** (Bluetooth) when asked.
 
