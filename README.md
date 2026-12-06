@@ -21,10 +21,12 @@ needed. It also sets up your PhantomDASH. Tuned or stock, it works the same. Mad
   pressure against target, how hard the turbo worked, how hot the intake air got, and your 0–60, 40–80 and 60–100 mph times. Shifts
   are left out, so a gear change doesn't look like knock, and the times come from the rear wheels when they're logged, so wheelspin
   can't fool the clock. The strongest pull gets a star. Share it as a picture or copy it as text.
+* **Your route on a map.** Turn on the GPS route and each log saves where you drove. The map shows the route coloured by boost (or any value), each pull labelled, your peak boost and top speed, and a replay that drives the route again with the numbers counting along. Tap a spot and the graph jumps there. On the Gauges screen, a live map follows the car. The route stays on your phone and is never shared with your logs.
 * **Compare.** Lay a second log over the first, lined up at the strongest pull of each, to see what a change did.
 * **Notes.** Add a note to any log (fuel, parts, weather) so you know what changed between two logs.
 * **Your files, your way.** Logs are CSV files in the same layout as Simos.app logs, so the tools you already use open them. Share them straight from the app, or open logs from Simos.app, Simos Tools or your PC with **Open file**.
 * **Remembers your setup.** The app reconnects to your dongle and picks the lists and gauges you chose for your car the last time.
+* **Looks like your dash.** The same eleven themes as the PhantomDASH, a day one and a night one, switched at sunrise and sunset where you are. With **Match my dash** on, the app uses your dash's themes and night hours.
 * **PhantomDASH settings.** Opens the dash's own settings page inside the app and joins the dash's Wi-Fi for you (scan the dash's code once). Already on the dash's Wi-Fi? The app uses that.
 
 PhantomLOG **only reads**: it never flashes or tunes your car. For flashing and tuning, use Simos.app with your PhantomCAN.
@@ -45,7 +47,7 @@ PhantomLOG also sets up the **PhantomDASH**, the in-car dash that shows the same
 
 ## Install
 
-1. On your phone, open the [latest release](../../releases/latest) and download **PhantomLog-1.1.4.apk**.
+1. On your phone, open the [latest release](../../releases/latest) and download **PhantomLog-1.1.5.apk**.
 2. Open the file. Android asks to allow installs from this source the first time: allow it, then tap **Install**.
 3. Open PhantomLOG and allow **Nearby devices** (Bluetooth) when asked.
 
@@ -63,7 +65,7 @@ To check the download, compare its SHA-256 with the one in `SHA256SUMS` on the r
 * **One app at a time.** While PhantomLOG is connected, the PhantomDASH pauses and shows **APP CONNECTED**, and Simos.app can't connect.
 * **The road dyno reads lower than a Dynojet.** It estimates real power at the wheels, close to what a Mustang (load) dyno shows; a Dynojet usually reads about 10–15 % higher. A stock Mk7 GTI (228 hp) often shows about 220 whp on a Dynojet, and about 200 here. Use a pull in 3rd gear or higher on a flat road; 1st and 2nd gear and pulls with wheelspin are marked not reliable.
 * **Haldex** can be logged on its own, not together with the engine or transmission.
-* **Your logs stay on your phone.** The app uses the internet only to check for firmware updates.
+* **Your logs stay on your phone.** The app uses the internet only to check for firmware updates and to draw the map behind a route. Location is used only for the route and for sunrise and sunset, and only if you allow it; you can turn the route off in Settings.
 * **Dash settings only while parked.** Joining the dash's Wi-Fi can interrupt wireless Android Auto or CarPlay for a moment, and the dash refuses changes above 10 mph.
 * **Safety.** Don't operate the app while driving. Set it up before you go, or let a passenger handle it.
 * Modifying a vehicle's emissions equipment or its emissions-related software can be illegal for road use where you live. PhantomLOG only shows and records what a control unit reports; you are responsible for complying with local law.
@@ -79,6 +81,7 @@ PhantomLOG is built with [Flutter](https://flutter.dev) and these open-source pa
 * flutter_reactive_ble and reactive_ble_mobile by Signify Holding (BSD license)
 * mobile_scanner by Julian Steenbakker (BSD 3-Clause), using Google ML Kit for reading codes
 * webview_flutter, webview_flutter_android, path_provider and material_ui by the Flutter Authors (BSD 3-Clause)
+* google_maps_flutter by the Flutter Authors (BSD 3-Clause), using the Google Maps SDK for Android under Google's terms; map data © Google
 * share_plus by the Flutter project authors (BSD 3-Clause)
 * permission_handler by Baseflow (MIT)
 * cryptography (Apache 2.0)
