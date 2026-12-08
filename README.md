@@ -47,7 +47,7 @@ PhantomLOG also sets up the **PhantomDASH**, the in-car dash that shows the same
 
 ## Install
 
-1. On your phone, open the [latest release](../../releases/latest) and download **PhantomLog-1.1.5.apk**.
+1. On your phone, open the [latest release](../../releases/latest) and download **PhantomLog-1.1.6.apk**.
 2. Open the file. Android asks to allow installs from this source the first time: allow it, then tap **Install**.
 3. Open PhantomLOG and allow **Nearby devices** (Bluetooth) when asked.
 
@@ -62,7 +62,8 @@ To check the download, compare its SHA-256 with the one in `SHA256SUMS` on the r
 
 ## Good to know
 
-* **One app at a time.** While PhantomLOG is connected, the PhantomDASH pauses and shows **APP CONNECTED**, and Simos.app can't connect.
+* **Your dash stays live while you log.** While PhantomLOG is connected, your PhantomDASH keeps showing live values from what PhantomLOG is reading, as long as both read the car the same way (HSL or mode 22). If they don't, PhantomLOG lets you know once. With PhantomCAN firmware from before December 2026, the dash pauses and shows **APP CONNECTED** instead.
+* **One app at a time.** While PhantomLOG is connected, Simos.app can't connect.
 * **The road dyno reads lower than a Dynojet.** It estimates real power at the wheels, close to what a Mustang (load) dyno shows; a Dynojet usually reads about 10–15 % higher. A stock Mk7 GTI (228 hp) often shows about 220 whp on a Dynojet, and about 200 here. Use a pull in 3rd gear or higher on a flat road; 1st and 2nd gear and pulls with wheelspin are marked not reliable.
 * **Haldex** can be logged on its own, not together with the engine or transmission.
 * **Your logs stay on your phone.** The app uses the internet only to check for firmware updates and to draw the map behind a route. Location is used only for the route and for sunrise and sunset, and only if you allow it; you can turn the route off in Settings.
