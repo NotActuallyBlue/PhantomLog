@@ -16,8 +16,8 @@ needed. It also sets up your PhantomDASH. Tuned or stock, it works the same. Mad
 * **Live gauges.** Big, readable gauges with peaks and warning ranges, for when you don't have a PhantomDASH. Your first two gauges sit in one big card with a shift-light bar (or choose an even grid). Choose 4, 6 or 8 and what each one shows; the app keeps them for your car. A banner names any value that goes past its red limit, and you can set your own yellow and red limits for any gauge. Turn the phone sideways for a phone-mount layout with three big numbers. Pick your turbo (IS20 or IS38, or automatic) when you change what to log.
 * **Health check after every pull.** Tap a log and each pull is told plainly: timing pulled (which cylinder, at what rpm), boost against its target, fuel pressure, lambda against target, intake air and wheelspin, each green, yellow or red. It says what the log shows, not whether your tune is safe: that's your tuner's call. **Share** sends the log with the check as text.
 * **Your logs at a glance.** Every log shows its pulls, peak boost, 0–60 and anything the check found ("Knock cyl 2", "Clean"), with filters for logs with pulls and flagged logs. The home screen shows your latest pulls.
-* **Log viewer.** Charts, split view, scatter, heatmap and a road dyno, right on the phone, in metric or imperial. The dyno works out your power and torque at the wheels from a full-throttle pull, with estimates of what a Mustang dyno and a Dynojet would show.
-* **Analyze.** Every full-throttle pull side by side: ECU power and torque, boost, the worst knock and which cylinder, lambda and fuel
+* **Log viewer.** Charts, split view, scatter, heatmap and a road dyno, right on the phone, in metric or imperial. The dyno works out your power at the wheels and at the crank from a full-throttle pull, about what a Mustang dyno would read, with a Dynojet estimate beside it. Those are the power numbers your logs, pulls and Analyze lead with.
+* **Analyze.** Every full-throttle pull side by side: wheel and crank power, the ECU's own calculated power and torque (the load on your engine and gearbox, for limits), boost, the worst knock and which cylinder, lambda and fuel
   pressure against target, how hard the turbo worked, how hot the intake air got, and your 0–60, 40–80 and 60–100 mph times. Shifts
   are left out, so a gear change doesn't look like knock, and the times come from the rear wheels when they're logged, so wheelspin
   can't fool the clock. The strongest pull gets a star. Share it as a picture or copy it as text.
@@ -47,7 +47,7 @@ PhantomLOG also sets up the **PhantomDASH**, the in-car dash that shows the same
 
 ## Install
 
-1. On your phone, open the [latest release](../../releases/latest) and download **PhantomLog-1.1.6.apk**.
+1. On your phone, open the [latest release](../../releases/latest) and download **PhantomLog-1.1.7.apk**.
 2. Open the file. Android asks to allow installs from this source the first time: allow it, then tap **Install**.
 3. Open PhantomLOG and allow **Nearby devices** (Bluetooth) when asked.
 
@@ -64,7 +64,7 @@ To check the download, compare its SHA-256 with the one in `SHA256SUMS` on the r
 
 * **Your dash stays live while you log.** While PhantomLOG is connected, your PhantomDASH keeps showing live values from what PhantomLOG is reading, as long as both read the car the same way (HSL or mode 22). If they don't, PhantomLOG lets you know once. With PhantomCAN firmware from before December 2026, the dash pauses and shows **APP CONNECTED** instead.
 * **One app at a time.** While PhantomLOG is connected, Simos.app can't connect.
-* **The road dyno reads lower than a Dynojet.** It estimates real power at the wheels, close to what a Mustang (load) dyno shows; a Dynojet usually reads about 10–15 % higher. A stock Mk7 GTI (228 hp) often shows about 220 whp on a Dynojet, and about 200 here. Use a pull in 3rd gear or higher on a flat road; 1st and 2nd gear and pulls with wheelspin are marked not reliable.
+* **The road dyno reads lower than a Dynojet.** It estimates real power at the wheels, close to what a Mustang (load) dyno shows; a Dynojet usually reads about 10–15 % higher. A stock Mk7 GTI (228 hp) often shows about 220 whp on a Dynojet, and about 200 here. Use a pull in 3rd gear or higher on a flat road; pulls in 1st and 2nd gear or with wheelspin read low, so they're left out.
 * **Haldex** can be logged on its own, not together with the engine or transmission.
 * **Your logs stay on your phone.** The app uses the internet only to check for firmware updates and to draw the map behind a route. Location is used only for the route and for sunrise and sunset, and only if you allow it; you can turn the route off in Settings.
 * **Dash settings only while parked.** Joining the dash's Wi-Fi can interrupt wireless Android Auto or CarPlay for a moment, and the dash refuses changes above 10 mph.
