@@ -41,7 +41,7 @@ PhantomLOG also sets up the **PhantomDASH**, the in-car dash that shows the same
 ## What you need
 
 * An **Android phone**, Android 8 or newer, 64-bit (almost every phone from the last several years). The PhantomDASH page needs Android 10 or newer.
-* A **PhantomCAN** dongle in Simos mode.
+* A **PhantomCAN** dongle in Simos mode. PhantomLOG checks that it's a genuine PhantomCAN when it connects; other Bluetooth adapters aren't supported.
 * A car the PhantomCAN supports (see the PhantomCAN instructions).
 * iPhone: not yet.
 
