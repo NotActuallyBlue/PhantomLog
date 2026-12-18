@@ -47,7 +47,7 @@ PhantomLOG also sets up the **PhantomDASH**, the in-car dash that shows the same
 
 ## Install
 
-1. On your phone, open the [latest release](../../releases/latest) and download **PhantomLog-1.1.8.apk**.
+1. On your phone, open the [latest release](../../releases/latest) and download the **.apk** file (PhantomLog-1.1.9.apk right now).
 2. Open the file. Android asks to allow installs from this source the first time: allow it, then tap **Install**.
 3. Open PhantomLOG and allow **Nearby devices** (Bluetooth) when asked.
 
